@@ -1,0 +1,553 @@
+.skin-detail {
+    padding: var(--section-padding);
+    background: var(--alabaster);
+    min-height: 100vh;
+}
+
+/* Redesigned Header */
+.detail-header-premium {
+    margin-bottom: 80px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 80px;
+}
+
+.header-meta {
+    order: 1;
+}
+
+.header-visual-editorial {
+    order: 2;
+    position: relative;
+}
+
+.header-img-wrapper {
+    position: relative;
+    padding-bottom: 125%;
+    /* 4:5 Aspect Ratio */
+    height: 0;
+    overflow: hidden;
+    background: var(--silk);
+    mask-image: linear-gradient(to right, black 80%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to right, black 80%, transparent 100%);
+}
+
+.header-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: sepia(0.1) brightness(0.95);
+    transition: transform 1.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.header-visual-editorial:hover .header-img {
+    transform: scale(1.05);
+}
+
+.image-caption {
+    position: absolute;
+    bottom: -30px;
+    right: -40px;
+    font-family: var(--font-sub);
+    font-style: italic;
+    font-size: 1.2rem;
+    color: var(--taupe);
+    background: var(--alabaster);
+    padding: 20px 40px;
+    z-index: 5;
+    white-space: nowrap;
+}
+
+.tag-outline {
+    display: inline-block;
+    padding: 4px 12px;
+    border: 1px solid var(--charcoal);
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+}
+
+.detail-name-large {
+    font-size: clamp(3rem, 6vw, 5rem);
+    color: var(--charcoal);
+    line-height: 1;
+    margin-bottom: 48px;
+}
+
+.id-signs-minimal {
+    max-width: 400px;
+}
+
+.id-title {
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--slate);
+    margin-bottom: 16px;
+}
+
+.signs-list-professional {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.id-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 0.9rem;
+    color: var(--charcoal);
+}
+
+.id-icon {
+    color: var(--muted-sage);
+}
+
+/* Professional Tab Navigation */
+.detail-tabs-container {
+    border-bottom: 1px solid var(--silk);
+    margin-bottom: 60px;
+    position: sticky;
+    top: 70px;
+    background: rgba(249, 249, 247, 0.8);
+    backdrop-filter: blur(10px);
+    z-index: 100;
+}
+
+.detail-tabs-professional {
+    display: flex;
+    gap: 40px;
+    overflow-x: auto;
+}
+
+.detail-tabs-professional::-webkit-scrollbar {
+    display: none;
+}
+
+.professional-tab {
+    padding: 24px 4px;
+    background: transparent;
+    border: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--slate);
+    cursor: pointer;
+    position: relative;
+    white-space: nowrap;
+    transition: var(--transition);
+}
+
+.professional-tab:hover {
+    color: var(--charcoal);
+}
+
+.professional-tab.active {
+    color: var(--charcoal);
+    font-weight: 700;
+}
+
+.tab-indicator {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: var(--charcoal);
+}
+
+/* Content Modules */
+.tab-modules {
+    min-height: 500px;
+}
+
+/* Ritual/Routine Module */
+.module-routine {
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+}
+
+.routine-nav {
+    display: flex;
+    gap: 24px;
+}
+
+.nav-btn {
+    padding: 12px 32px;
+    background: var(--ivory);
+    border: 1px solid var(--silk);
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.nav-btn.active {
+    background: var(--charcoal);
+    color: var(--ivory);
+    border-color: var(--charcoal);
+}
+
+.ritual-steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 24px;
+}
+
+.ritual-card {
+    background: var(--ivory);
+    padding: 32px;
+    border: 1px solid var(--silk);
+    display: flex;
+    gap: 24px;
+}
+
+.ritual-num {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    color: var(--silk);
+    line-height: 1;
+}
+
+.ritual-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 12px;
+}
+
+.ritual-top h4 {
+    font-size: 1.1rem;
+    color: var(--charcoal);
+}
+
+.ritual-time {
+    font-size: 0.7rem;
+    color: var(--slate);
+}
+
+.ritual-info p {
+    font-size: 0.9rem;
+    color: var(--slate);
+    line-height: 1.6;
+}
+
+.curated-products {
+    background: var(--snow);
+    padding: 60px 40px;
+    border: 1px solid var(--silk);
+    margin-top: 40px;
+}
+
+.curated-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 48px;
+    border-bottom: 1px solid var(--silk);
+    padding-bottom: 24px;
+}
+
+.curated-title {
+    font-size: 0.8rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin: 0;
+    text-align: left;
+}
+
+.curated-cta-group {
+    display: flex;
+    gap: 12px;
+}
+
+.btn-buy {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: var(--transition);
+    border: 1px solid var(--silk);
+    background: var(--ivory);
+    color: var(--charcoal);
+}
+
+.btn-buy.amazon:hover {
+    border-color: #FF9900;
+    background: #FFF9E6;
+}
+
+.btn-buy.flipkart:hover {
+    border-color: #2874F0;
+    background: #EBF3FF;
+}
+
+.btn-buy.nykaa:hover {
+    border-color: #FC2779;
+    background: #FFF0F5;
+}
+
+.curated-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 40px;
+}
+
+.curated-item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.curated-label {
+    font-size: 0.65rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--muted-sage);
+    font-weight: 700;
+}
+
+.curated-rec {
+    font-size: 0.95rem;
+    color: var(--charcoal);
+}
+
+/* Formulas/Ingredients Module */
+.formulas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 24px;
+}
+
+.formula-card {
+    padding: 40px;
+    background: var(--ivory);
+    border: 1px solid var(--silk);
+}
+
+.formula-name {
+    font-size: 1.2rem;
+    margin-bottom: 12px;
+    color: var(--charcoal);
+}
+
+.formula-purpose {
+    font-size: 0.9rem;
+    color: var(--slate);
+}
+
+/* Avoid/Mistakes Module */
+.module-avoid {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.avoid-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.avoid-item {
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: var(--ivory);
+    border: 1px solid var(--silk);
+}
+
+.avoid-icon {
+    color: var(--dusty-rose);
+    flex-shrink: 0;
+}
+
+/* Selects/Budget Module */
+.selects-comparison {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.select-path {
+    padding: 60px 40px;
+    background: var(--ivory);
+    border: 1px solid var(--silk);
+    display: flex;
+    flex-direction: column;
+}
+
+.select-path.luxury {
+    border-color: var(--charcoal);
+    background: var(--snow);
+}
+
+.path-tag {
+    font-size: 0.65rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+    color: var(--slate);
+}
+
+.select-path h4 {
+    font-size: 1.8rem;
+    line-height: 1.1;
+    margin-bottom: 40px;
+}
+
+.path-items {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 60px;
+    flex: 1;
+}
+
+.path-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 0.95rem;
+    color: var(--charcoal);
+}
+
+.path-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.full-width {
+    width: 100%;
+    justify-content: center;
+}
+
+/* Climate Module */
+.climate-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.climate-card {
+    padding: 60px 40px;
+    background: var(--ivory);
+    border: 1px solid var(--silk);
+    text-align: center;
+}
+
+.climate-icon {
+    margin-bottom: 32px;
+    color: var(--warm-taupe);
+}
+
+.climate-card h4 {
+    font-size: 1.4rem;
+    margin-bottom: 16px;
+}
+
+.climate-card p {
+    font-size: 0.95rem;
+    color: var(--slate);
+    line-height: 1.8;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+/* Home/DIY Module */
+.home-ritual-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 24px;
+}
+
+.home-card {
+    padding: 32px;
+    background: var(--ivory);
+    border: 1px solid var(--silk);
+}
+
+.home-card h4 {
+    font-size: 1.1rem;
+    margin-bottom: 12px;
+}
+
+.home-card p {
+    font-size: 0.85rem;
+    color: var(--slate);
+    margin-bottom: 20px;
+}
+
+.home-benefit {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.7rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--muted-sage);
+    font-weight: 700;
+}
+
+@media (max-width: 900px) {
+    .detail-header-premium {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        margin-bottom: 40px;
+    }
+
+    .header-meta {
+        order: 2;
+    }
+
+    .header-visual-editorial {
+        order: 1;
+        width: 100%;
+    }
+
+    .image-caption {
+        font-size: 1rem;
+        right: 0;
+        bottom: -20px;
+        padding: 15px 25px;
+    }
+
+    .selects-comparison,
+    .climate-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .detail-tabs-professional {
+        gap: 24px;
+    }
+}
+
+@media (max-width: 600px) {
+    .ritual-card {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .nav-btn {
+        flex: 1;
+        padding: 12px 10px;
+        font-size: 0.7rem;
+    }
+}
